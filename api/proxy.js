@@ -7,7 +7,7 @@ export default async function handler(req, res) {
     res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
     res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Ocp-Apim-Subscription-Key');
     res.setHeader('Access-Control-Expose-Headers', 'operation-location');
-    
+    // Deploy test 10.03.2026
     // Gestione preflight CORS
     if (req.method === 'OPTIONS') {
         res.status(200).end();
